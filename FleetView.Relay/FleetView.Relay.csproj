@@ -17,7 +17,7 @@
 
   <ItemGroup>
     <PackageReference Include="NetMQ" Version="4.0.4.2" />
-    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.14" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.15" />
     <!-- Pinned directly because Microsoft.Data.Sqlite 10.0.10 pulled SQLitePCLRaw.lib.e_sqlite3
          2.1.11, which bundles a SQLite build affected by CVE-2025-6965 (GHSA-2m69-gcr7-jv3q,
          memory corruption when aggregate terms exceed available columns, fixed upstream in SQLite
